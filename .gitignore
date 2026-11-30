@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+.pytest_cache/
+/pyRDF2Vec
+/DL-TC-Generator
+/dl-evaluation-framework
+/data/LOD_ML_Datasets/*
+!/data/LOD_ML_Datasets/*.md
+!/data/LOD_ML_Datasets/*.csv
+runs/
+/dl_eval.log

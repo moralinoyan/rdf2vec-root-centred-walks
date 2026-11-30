@@ -1,0 +1,391 @@
+{
+  "design_id": "ba-final-v2-external-high-budgets",
+  "files": [
+    {
+      "label": "tc01:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc01/synthetic_ontology/graph.nt",
+      "bytes": 2464892,
+      "sha256": "930c1b528792ef15d8ebb65134f29f0398eb10b597177fee52e6da68206f3dc9"
+    },
+    {
+      "label": "tc01:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc01/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 187384,
+      "sha256": "4c7ab6c08574000ad256c4a81674c80093294ce0cb876552ceecbf71b9f414f2"
+    },
+    {
+      "label": "tc01:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc01/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 25438,
+      "sha256": "d5969991c9e77744c3811ebbd11f0a351793ffe92d24903f1be975c431b89f17"
+    },
+    {
+      "label": "tc01:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc01/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 6350,
+      "sha256": "59c1e32f5503ed26cd62ca4f08590c1fd1268a86fc2e09b526b6f09157fd6e29"
+    },
+    {
+      "label": "tc02:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc02/synthetic_ontology/graph.nt",
+      "bytes": 2466789,
+      "sha256": "71490dd1d272b4dd16a931c909f71e6332fe5fec54654b1a6580907a5649a738"
+    },
+    {
+      "label": "tc02:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc02/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 187478,
+      "sha256": "8ea3f5172ee27b12747d36dc8c50e29f9612f983afbc0304a20486efb213ae78"
+    },
+    {
+      "label": "tc02:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc02/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 25396,
+      "sha256": "3a1d870012a62e324f8daf99255c2093853909e0f28de1cf5a93a55e570361e2"
+    },
+    {
+      "label": "tc02:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc02/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 6360,
+      "sha256": "96f584c2ecf828e90f9e2eaccd59283cd3f75b5732d324bde5e370e60a3709a7"
+    },
+    {
+      "label": "tc03:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc03/synthetic_ontology/graph.nt",
+      "bytes": 2442699,
+      "sha256": "da9406872426a4401624bb63f046cca77a7cfa463531a5991ef8d87494809362"
+    },
+    {
+      "label": "tc03:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc03/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 187552,
+      "sha256": "b12c8060b0fb9e81c88ef2a45ca8a11b42d00d76aed58236a195ddf741af9b8a"
+    },
+    {
+      "label": "tc03:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc03/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 25379,
+      "sha256": "8b1c9db907e8c3f463909d6363c43c7c154dbaaeaf80b45dfe164d53fc54c42c"
+    },
+    {
+      "label": "tc03:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc03/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 6359,
+      "sha256": "f122aca2db5646279b04492c4d2586e74786e39051717177c422e3f66541efaf"
+    },
+    {
+      "label": "tc04:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc04/synthetic_ontology/graph.nt",
+      "bytes": 53439212,
+      "sha256": "c683a7fdc872fca9e5c71307192105c4ce51afa5ffee788fbb9ac8a1a7e3bed8"
+    },
+    {
+      "label": "tc04:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc04/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 4597137,
+      "sha256": "cfb69a4af00348de8af2fff25305e5b0e677e0175f386087e8b759b6fb4549e0"
+    },
+    {
+      "label": "tc04:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc04/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 56037,
+      "sha256": "4301d10c00922c4df1e660261974a3cc3e799c471ed878bd97b9f3cecd4cd0ed"
+    },
+    {
+      "label": "tc04:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc04/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 14062,
+      "sha256": "221b026ecf6b1f4688a954065e2968d9e099eabc0fa5dee8e704ccdf5ea5016e"
+    },
+    {
+      "label": "tc05:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc05/synthetic_ontology/graph.nt",
+      "bytes": 3334854,
+      "sha256": "16e8fa3ba02e8a67d3b9dd7d1fc43ac0b65eccbdc6b76ed2f019265a504d1783"
+    },
+    {
+      "label": "tc05:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc05/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 266928,
+      "sha256": "cf23690d3a3c0dd8668967a42ff46abe20b1cb0b3d550acb5eb6d7f78dea1bc3"
+    },
+    {
+      "label": "tc05:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc05/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 44098,
+      "sha256": "728b732dc87fff02dd6ffbf8b0e1dbdedf00e97e2d6aa440845edceb1043dad9"
+    },
+    {
+      "label": "tc05:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc05/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 10903,
+      "sha256": "d495f665aa458e5c136dd6fd483ba61dedf4ff7e9f03a99731956681960c8495"
+    },
+    {
+      "label": "tc06:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc06/synthetic_ontology/graph.nt",
+      "bytes": 2509335,
+      "sha256": "33a2e935eb565033974b044b04fc01a0386540558cd6916ee4dc42f0ae98189f"
+    },
+    {
+      "label": "tc06:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc06/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 187535,
+      "sha256": "3526b80babb8f4af80a4b0bedcf2191add2214555104e4fa87f784b0ecb52aa5"
+    },
+    {
+      "label": "tc06:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc06/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 25384,
+      "sha256": "f82abe3575524e4d33eff1a137107a56f0dbedc50f03ca28ab4aadb067edc4b8"
+    },
+    {
+      "label": "tc06:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc06/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 6367,
+      "sha256": "9a3cd1c51d9bc5c18ecbd14c09697553ff3bb24be14babd7e5fba80573eb097a"
+    },
+    {
+      "label": "tc07:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc07/synthetic_ontology/graph.nt",
+      "bytes": 3367108,
+      "sha256": "5a433dc4c10d5a2f29667c0d329c89df76c0c0aeb28298df13c14f031e32e103"
+    },
+    {
+      "label": "tc07:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc07/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 267351,
+      "sha256": "65acbfef19a6eaada9328e39a24dad8b31030066dbee132e39f9fe963602e79b"
+    },
+    {
+      "label": "tc07:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc07/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 58637,
+      "sha256": "58ec4f03e0dad516af776ba576407802db10233098bf405a7cf24ac1acd07f94"
+    },
+    {
+      "label": "tc07:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc07/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 14685,
+      "sha256": "2d6e9a51f8219668143a76f9afa365d45ffeea3dd1f710eeed3a7f82d31360a8"
+    },
+    {
+      "label": "tc08:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc08/synthetic_ontology/graph.nt",
+      "bytes": 2510793,
+      "sha256": "bb6ea5ae406ee2a7eff84b3cc7227c9e41b4bd60c28f8dc2069b22aca4764d76"
+    },
+    {
+      "label": "tc08:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc08/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 187590,
+      "sha256": "b767fee42e3b44b7bfe3b969ea50a4a815b7dbc42d69d45a9381d96b1e9bb8b1"
+    },
+    {
+      "label": "tc08:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc08/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 25406,
+      "sha256": "5ba6f0f1f8b259dd07d8b8f7027c3d62c1fb5c183910ac93068a2b9bfe08a16e"
+    },
+    {
+      "label": "tc08:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc08/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 6360,
+      "sha256": "9bd2b191861f6071c1997bdf64986c4f8f33bdc155d901ed50d7f1ad7744cc48"
+    },
+    {
+      "label": "tc09:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc09/synthetic_ontology/graph.nt",
+      "bytes": 3708765,
+      "sha256": "e7a7d4b139469d11f3c26dc87445b328292afa2f0f22c4c45bf9d80920a66511"
+    },
+    {
+      "label": "tc09:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc09/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 294800,
+      "sha256": "bafae2fad8ebe621da469510a0f1056ce30eb036379581c3317afad6f5e9641c"
+    },
+    {
+      "label": "tc09:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc09/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 29509,
+      "sha256": "296e7ba078d2e7cd60dca4f32a26602144a5103648cd1aae6d959e6bce505f52"
+    },
+    {
+      "label": "tc09:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc09/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 8433,
+      "sha256": "6cd252a9aa19446129280fc763120ad0461544d21d443279d33b4687f6a11130"
+    },
+    {
+      "label": "tc10:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc10/synthetic_ontology/graph.nt",
+      "bytes": 3286931,
+      "sha256": "9ab01075a0045cf75bcdb7079fc5c3e0ae0ea9c0e487a39a44e15ca30fee3270"
+    },
+    {
+      "label": "tc10:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc10/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 251974,
+      "sha256": "5aa56cc7fa7d7f9e8e87488bc4818be1a87f67a9a44379399327eef3c356f66c"
+    },
+    {
+      "label": "tc10:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc10/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 51821,
+      "sha256": "272b8e08767dfec1d83bf3dc5e33554bc0a2472e15c0c8e0d8eaa5beffd08834"
+    },
+    {
+      "label": "tc10:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc10/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 13384,
+      "sha256": "e80dcff3a78804707780c8dab8441bbd068bfcb68403d4984ad6f519a83f2832"
+    },
+    {
+      "label": "tc11:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc11/synthetic_ontology/graph.nt",
+      "bytes": 2975809,
+      "sha256": "91c435b15025318a7809b50745900593fd9b187900bf6fae604993d5b48a3ba6"
+    },
+    {
+      "label": "tc11:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc11/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 223506,
+      "sha256": "8e58baa41a57c2f49cfe08ee7514f22cf8b8e8078a389fefb6be22e4750904ec"
+    },
+    {
+      "label": "tc11:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc11/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 25425,
+      "sha256": "527cd9d614331a370b2666de6f7c2fcbc659516e9126e3b30791921d56a7cf92"
+    },
+    {
+      "label": "tc11:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc11/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 6346,
+      "sha256": "2acb001f45f416e36f760b6a7079183644210f171b5621bbed1ae2975d5c8995"
+    },
+    {
+      "label": "tc12:graph",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc12/synthetic_ontology/graph.nt",
+      "bytes": 4716297,
+      "sha256": "004bada701cacb47ce6459333fbe56796bbc09367e55c2852919350e22e007ad"
+    },
+    {
+      "label": "tc12:entities",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc12/synthetic_ontology/dgl-ke-graph/data/entities.dict",
+      "bytes": 394528,
+      "sha256": "fc18922210717d0e0c50349f3fe498cd10b0958211fff70e1bb54d45e3fe6c76"
+    },
+    {
+      "label": "tc12:train",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc12/synthetic_ontology/1000/train_test/train.txt",
+      "bytes": 59787,
+      "sha256": "c25f6690c0e82cda6d40513ede0b26b00409572c82efd5d119ebfb00d13d22cf"
+    },
+    {
+      "label": "tc12:test",
+      "path": "DL-TC-Generator/results/v1/synthetic_ontology/tc12/synthetic_ontology/1000/train_test/test.txt",
+      "bytes": 14927,
+      "sha256": "55082793b1a70ec3b5f3f9af46e7bd9a0443d33a7a33fd8781fb290aca69a963"
+    },
+    {
+      "label": "AIFB:graph",
+      "path": "data/LOD_ML_Datasets/AIFB/prepared/graph_clean.nt",
+      "bytes": 6242851,
+      "sha256": "3f36c0c9a80b90f358f5167621de802eef05aa37854f6c4a014e375688fe7c3e"
+    },
+    {
+      "label": "AIFB:train",
+      "path": "data/LOD_ML_Datasets/AIFB/prepared/train.txt",
+      "bytes": 10388,
+      "sha256": "776fe617ee6f91bc1426519afae6a4b9e03382816a5b5ca71afd320275a38a46"
+    },
+    {
+      "label": "AIFB:test",
+      "path": "data/LOD_ML_Datasets/AIFB/prepared/test.txt",
+      "bytes": 2670,
+      "sha256": "b4e6148fe0f97d8580ae3d4d6112aef828faac179d42fc4ec5375356fd82cfb1"
+    },
+    {
+      "label": "AIFB:manifest",
+      "path": "data/LOD_ML_Datasets/AIFB/prepared/manifest.json",
+      "bytes": 1454,
+      "sha256": "af09d124891d6f48cc54d776aeeb994135b5082580a5ab04796ac0257d26ddc2"
+    },
+    {
+      "label": "MUTAG:graph",
+      "path": "data/LOD_ML_Datasets/MUTAG/prepared/graph_clean.nt",
+      "bytes": 10717209,
+      "sha256": "69fe3383ae36d6ea5064a6745f04402707e3108e3d395bb93a4ea6639d449b18"
+    },
+    {
+      "label": "MUTAG:train",
+      "path": "data/LOD_ML_Datasets/MUTAG/prepared/train.txt",
+      "bytes": 12435,
+      "sha256": "673e3e9f2f141b85e45174c4312502797f1207957cd8f0d8315b806ae010c23e"
+    },
+    {
+      "label": "MUTAG:test",
+      "path": "data/LOD_ML_Datasets/MUTAG/prepared/test.txt",
+      "bytes": 3107,
+      "sha256": "f9b2abc0080771d494c53d96bbf304b2ed7392b7e71d78512a55eb9ed69ef98b"
+    },
+    {
+      "label": "MUTAG:manifest",
+      "path": "data/LOD_ML_Datasets/MUTAG/prepared/manifest.json",
+      "bytes": 1049,
+      "sha256": "d5ceb4ed7e30d5feb75fe37daf4542217683f51dd1a7dc7811bbdce17311a7b8"
+    },
+    {
+      "label": "BGS:graph",
+      "path": "data/LOD_ML_Datasets/BGS/prepared/graph_clean.nt",
+      "bytes": 219139569,
+      "sha256": "11bc3f2e86d3cef8a720d57f34a5b09347f307f7d92c014d8c98827a5e69b66e"
+    },
+    {
+      "label": "BGS:train",
+      "path": "data/LOD_ML_Datasets/BGS/prepared/train.txt",
+      "bytes": 6526,
+      "sha256": "2173e93b81a018ac0ebc7b39be3f1eb2309555ea6c98a13fe4b3d937c42ab2be"
+    },
+    {
+      "label": "BGS:test",
+      "path": "data/LOD_ML_Datasets/BGS/prepared/test.txt",
+      "bytes": 1620,
+      "sha256": "f8c23bb8b20f833da740d37773733796138a701a0d4634ece227224ab497d0d6"
+    },
+    {
+      "label": "BGS:manifest",
+      "path": "data/LOD_ML_Datasets/BGS/prepared/manifest.json",
+      "bytes": 1213,
+      "sha256": "ba609ad8696667653266ed76ed47bbc2ce3660eebec63f8e60bec200e0a85946"
+    },
+    {
+      "label": "AM:graph",
+      "path": "data/LOD_ML_Datasets/AM/prepared/graph_clean.nt",
+      "bytes": 816676579,
+      "sha256": "6d6054235ff1e1cc31c7ff4c159bdbd358279f5e6a4cb814353c040c4e4b3b73"
+    },
+    {
+      "label": "AM:train",
+      "path": "data/LOD_ML_Datasets/AM/prepared/train.txt",
+      "bytes": 40062,
+      "sha256": "f3862076680941d4cf2bd4983ce22e4e54e0612ad21eab0bbf72a8f7c7232098"
+    },
+    {
+      "label": "AM:test",
+      "path": "data/LOD_ML_Datasets/AM/prepared/test.txt",
+      "bytes": 9898,
+      "sha256": "fe017bdf6ecbd49a435daf891db0fad88b97aadda36f9b23f2687c6ec55dd07a"
+    },
+    {
+      "label": "AM:manifest",
+      "path": "data/LOD_ML_Datasets/AM/prepared/manifest.json",
+      "bytes": 1955,
+      "sha256": "32d926804ea943ba8b5a15beb2741bb5e777badc1cf1d928a8ff2e3a05c7828b"
+    }
+  ],
+  "file_count": 64,
+  "total_bytes": 1147892685
+}

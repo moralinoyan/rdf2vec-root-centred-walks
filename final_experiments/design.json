@@ -1,0 +1,65 @@
+{
+  "design_id": "ba-final-v2-external-high-budgets",
+  "datasets": {
+    "dlcc": [
+      "tc01", "tc02", "tc03", "tc04", "tc05", "tc06",
+      "tc07", "tc08", "tc09", "tc10", "tc11", "tc12"
+    ],
+    "external": ["AIFB", "MUTAG", "BGS", "AM"]
+  },
+  "master_seeds": [42, 43, 44, 45, 46],
+  "walk": {
+    "depth": 4,
+    "budgets": [4, 20, 100, 500, 1000],
+    "external_only_budgets": [500, 1000],
+    "with_visited": false,
+    "deduplicate": false
+  },
+  "word2vec": {
+    "architecture": "skipgram",
+    "vector_size": 512,
+    "window": 5,
+    "epochs": 5,
+    "workers": 4,
+    "negative": 5,
+    "min_count": 0,
+    "sample": 0.0,
+    "shrink_windows": true
+  },
+  "dimension_ablation": {
+    "budget": 100,
+    "master_seeds": [42, 43, 44],
+    "vector_sizes": [32, 64, 128, 256, 512]
+  },
+  "corpus_modes": ["native", "random_matched"],
+  "token_matching": {
+    "limit_source": "paired_random_tokens",
+    "sampling_unit": "complete_sentence",
+    "minimum_sentences_per_root": 1,
+    "selection": "keyed_blake2b_priority",
+    "upsampling": false
+  },
+  "walkers": [
+    {"name": "random", "family": "random"},
+    {"name": "restart_p0.25", "family": "restart", "restart_probability": 0.25},
+    {"name": "restart_p0.50", "family": "restart", "restart_probability": 0.5},
+    {"name": "restart_p0.75", "family": "restart", "restart_probability": 0.75},
+    {"name": "lookahead2_p0.25", "family": "lookahead2", "restart_probability": 0.25, "lookahead": 2},
+    {"name": "lookahead2_p0.50", "family": "lookahead2", "restart_probability": 0.5, "lookahead": 2},
+    {"name": "lookahead2_p0.75", "family": "lookahead2", "restart_probability": 0.75, "lookahead": 2},
+    {"name": "path_count_alpha-2_packed", "family": "path_count", "alpha": -2, "packing": "repeat_root"},
+    {"name": "path_count_alpha-1_packed", "family": "path_count", "alpha": -1, "packing": "repeat_root"},
+    {"name": "path_count_alpha0_packed", "family": "path_count", "alpha": 0, "packing": "repeat_root"},
+    {"name": "path_count_alpha+1_packed", "family": "path_count", "alpha": 1, "packing": "repeat_root"},
+    {"name": "path_count_alpha+2_packed", "family": "path_count", "alpha": 2, "packing": "repeat_root"},
+    {"name": "path_count_alpha0_separate", "family": "path_count", "alpha": 0, "packing": "none"},
+    {"name": "ngram_n1_wildcards1", "family": "ngram", "grams": 1, "wildcards": 1},
+    {"name": "community_p0.10_resolution1", "family": "community", "hop_probability": 0.1, "resolution": 1.0}
+  ],
+  "evaluation": {
+    "primary_classifier": "SVM",
+    "primary_standard_deviation": "sample",
+    "also_report_population_standard_deviation": true,
+    "require_all_seeds": true
+  }
+}
