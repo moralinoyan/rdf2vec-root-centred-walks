@@ -19,3 +19,5 @@ An earlier export incorrectly tagged ten measured AM training runs at budget 1,0
 - `corpus_mode=native` uses the extracted corpus as-is. `random_matched` caps tokens at the paired Random corpus. Random is trained once and serves as the baseline for both conditions.
 - `native_tokens` and `native_sentences` describe the extracted corpus. `training_tokens` and `training_sentences` describe the corpus consumed by Word2Vec. Five token-limited AM runs at budget 1,000 lack post-matching size metadata, so those two fields are blank. Their extraction sizes, times and accuracy remain available.
 - `synthetic=0` marks measured runs. DLCC graphs are synthetic benchmark inputs on which real extraction and training runs were performed.
+
+The summaries in this repository were regenerated from the complete corrected seed export, including the seeded bootstrap intervals. The per-run measurements are unchanged. Floating-point standard deviations may differ in the last digit across Python versions.
