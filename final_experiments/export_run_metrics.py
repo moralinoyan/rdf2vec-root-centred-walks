@@ -33,11 +33,18 @@ def main():
             result = json.load(archive.extractfile(member))
             matching[result["task"]["task_id"]] = result["matching"]
 
+    random_limits = {
+        (dataset, budget, seed): row["tokens"]
+        for (dataset, budget, walker, seed), row in extractions.items()
+        if walker == "random"
+    }
     output = []
     for row in read_csv(args.results / "raw_seed_results.csv"):
         extraction = extractions[tuple(row[field].lower() for field in KEY)]
         tokens, sentences = extraction["tokens"], extraction["sentences"]
+        token_limit = ""
         if row["corpus_mode"] == "random_matched":
+            token_limit = random_limits[(row["dataset"].lower(), row["budget"], row["master_seed"])]
             metadata = matching.get(row["task_id"])
             if metadata is None:
                 tokens, sentences = "", ""
@@ -53,6 +60,7 @@ def main():
             "native_tokens": extraction["tokens"],
             "native_sentences": extraction["sentences"],
             "training_tokens": tokens,
+            "training_token_limit": token_limit,
             "training_sentences": sentences,
         })
     write_csv(args.output, output)
