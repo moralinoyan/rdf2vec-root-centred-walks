@@ -33,6 +33,10 @@ def main():
             result = json.load(archive.extractfile(member))
             matching[result["task"]["task_id"]] = result["matching"]
 
+    recovered_path = args.results / "recovered-matching.csv"
+    recovered = {
+        row["task_id"]: row for row in read_csv(recovered_path)
+    } if recovered_path.is_file() else {}
     random_limits = {
         (dataset, budget, seed): row["tokens"]
         for (dataset, budget, walker, seed), row in extractions.items()
@@ -53,6 +57,23 @@ def main():
                     raise ValueError(f"Source token count differs for {row['task_id']}")
                 tokens = metadata["matched_tokens"]
                 sentences = int(sentences) - metadata["removed_sentences"]
+            if row["task_id"] in recovered:
+                item = recovered.pop(row["task_id"])
+                recovered_tokens = int(item["training_tokens"])
+                recovered_sentences = int(item["training_sentences"])
+                removed_tokens = int(extraction["tokens"]) - recovered_tokens
+                removed_sentences = int(extraction["sentences"]) - recovered_sentences
+                minimum = int(extraction["min_sentence_length"])
+                maximum = int(extraction["max_sentence_length"])
+                if not (
+                    0 <= int(token_limit) - recovered_tokens < maximum
+                    and minimum * removed_sentences <= removed_tokens <= maximum * removed_sentences
+                    and minimum * recovered_sentences <= recovered_tokens <= maximum * recovered_sentences
+                ):
+                    raise ValueError(f"Invalid recovered corpus counts for {row['task_id']}")
+                if metadata is not None and (tokens, sentences) != (recovered_tokens, recovered_sentences):
+                    raise ValueError(f"Recovered counts disagree with metadata for {row['task_id']}")
+                tokens, sentences = recovered_tokens, recovered_sentences
         output.append({
             **row,
             "extraction_task_id": extraction["task_id"],
@@ -63,6 +84,8 @@ def main():
             "training_token_limit": token_limit,
             "training_sentences": sentences,
         })
+    if recovered:
+        raise ValueError(f"Recovered counts have no token-limited run: {sorted(recovered)}")
     write_csv(args.output, output)
 
 
