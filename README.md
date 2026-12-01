@@ -1,8 +1,6 @@
 # Root-Centred Walk Strategies for RDF2Vec
 
-Restart, Lookahead, and Path-Count Sampling
-
-Replication materials for Noyan Morali’s bachelor thesis. The study compares 15 RDF2Vec walker configurations on four SW4ML datasets and twelve DLCC test cases. Budgets 4, 20 and 100 cover all datasets. Budgets 500 and 1,000 cover the external datasets. The main study uses five seeds and 512-dimensional embeddings. The dimension ablation covers 32, 64, 128 and 256 dimensions at budget 100.
+Replication materials for “Root-Centred Walk Strategies for RDF2Vec”. The study compares 15 RDF2Vec walker configurations on four SW4ML datasets and twelve DLCC test cases. Budgets 4, 20 and 100 cover all datasets. Budgets 500 and 1,000 cover the external datasets. The main study uses five seeds and 512-dimensional embeddings. The dimension ablation covers 32, 64, 128 and 256 dimensions at budget 100.
 
 ## Repository layout
 
