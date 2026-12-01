@@ -5,8 +5,8 @@ __pycache__/
 /pyRDF2Vec
 /DL-TC-Generator
 /dl-evaluation-framework
-/data/LOD_ML_Datasets/*
-!/data/LOD_ML_Datasets/*.md
-!/data/LOD_ML_Datasets/*.csv
+/data/sw4ml/*
+!/data/sw4ml/*.md
+!/data/sw4ml/*.csv
 runs/
 /dl_eval.log

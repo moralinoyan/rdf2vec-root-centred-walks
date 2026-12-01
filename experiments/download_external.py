@@ -12,7 +12,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--datasets", nargs="+", choices=("AIFB", "AM", "BGS", "MUTAG"))
     args = parser.parse_args()
-    sources = REPOSITORY / "data/LOD_ML_Datasets/sources.csv"
+    sources = REPOSITORY / "data/sw4ml/sources.csv"
     with sources.open(newline="", encoding="utf-8") as handle:
         for row in csv.DictReader(handle):
             relative = Path(row["path"])

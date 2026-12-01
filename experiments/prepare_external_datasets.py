@@ -6,7 +6,7 @@ TSV splits, and writes an audit manifest with hashes and entity coverage.
 
 Run from the repository root::
 
-    .venv/bin/python 1experiments/scripts/prepare_external_datasets.py
+    .venv/bin/python experiments/prepare_external_datasets.py
 """
 
 from __future__ import annotations
@@ -25,8 +25,8 @@ from rdflib.plugins.parsers.notation3 import RDFSink, SinkParser
 from rdflib.plugins.serializers.nt import _quoteLiteral
 
 
-ROOT = Path(__file__).resolve().parents[2]
-DATA_ROOT = ROOT / "data/LOD_ML_Datasets"
+ROOT = Path(__file__).resolve().parents[1]
+DATA_ROOT = ROOT / "data/sw4ml"
 
 
 @dataclass(frozen=True)

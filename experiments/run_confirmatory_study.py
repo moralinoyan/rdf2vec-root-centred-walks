@@ -8,13 +8,13 @@ accuracy results for scientific interpretation.
 Examples from the repository root::
 
     # Inspect the immutable pilot plan without training.
-    .venv/bin/python 1experiments/scripts/run_confirmatory_study.py --pilot --dry-run
+    .venv/bin/python experiments/run_confirmatory_study.py --pilot --dry-run
 
     # Execute the technical pilot.
-    .venv/bin/python 1experiments/scripts/run_confirmatory_study.py --pilot
+    .venv/bin/python experiments/run_confirmatory_study.py --pilot
 
     # Execute one resumable full-study slice after the pilot is accepted.
-    .venv/bin/python 1experiments/scripts/run_confirmatory_study.py \
+    .venv/bin/python experiments/run_confirmatory_study.py \
       --full-study \
       --test-cases tc01,tc02 --budgets 4 --seeds 42
 """
@@ -43,7 +43,7 @@ from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 import numpy as np
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 for package_root in (ROOT / "pyRDF2Vec", ROOT / "dl-evaluation-framework"):
     if str(package_root) not in sys.path:
         sys.path.insert(0, str(package_root))

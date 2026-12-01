@@ -5,8 +5,8 @@ The [University of Mannheim SW4ML benchmark](https://data.dws.informatik.uni-man
 From the repository root, run:
 
 ```sh
-python final_experiments/download_external.py
-python 1experiments/scripts/prepare_external_datasets.py
+python experiments/download_external.py
+python experiments/prepare_external_datasets.py
 ```
 
 Preparation writes graphs with the following predicates removed, normalized splits, hashes and coverage audits under each dataset’s `prepared/` directory.

@@ -291,101 +291,101 @@
     },
     {
       "label": "AIFB:graph",
-      "path": "data/LOD_ML_Datasets/AIFB/prepared/graph_clean.nt",
+      "path": "data/sw4ml/AIFB/prepared/graph_clean.nt",
       "bytes": 6242851,
       "sha256": "3f36c0c9a80b90f358f5167621de802eef05aa37854f6c4a014e375688fe7c3e"
     },
     {
       "label": "AIFB:train",
-      "path": "data/LOD_ML_Datasets/AIFB/prepared/train.txt",
+      "path": "data/sw4ml/AIFB/prepared/train.txt",
       "bytes": 10388,
       "sha256": "776fe617ee6f91bc1426519afae6a4b9e03382816a5b5ca71afd320275a38a46"
     },
     {
       "label": "AIFB:test",
-      "path": "data/LOD_ML_Datasets/AIFB/prepared/test.txt",
+      "path": "data/sw4ml/AIFB/prepared/test.txt",
       "bytes": 2670,
       "sha256": "b4e6148fe0f97d8580ae3d4d6112aef828faac179d42fc4ec5375356fd82cfb1"
     },
     {
       "label": "AIFB:manifest",
-      "path": "data/LOD_ML_Datasets/AIFB/prepared/manifest.json",
-      "bytes": 1454,
-      "sha256": "af09d124891d6f48cc54d776aeeb994135b5082580a5ab04796ac0257d26ddc2"
+      "path": "data/sw4ml/AIFB/prepared/manifest.json",
+      "bytes": 1414,
+      "sha256": "9283f380af94ed7491ae9286dcb6207e4bad7c55180bf18d7ac2a342d766dd5a"
     },
     {
       "label": "MUTAG:graph",
-      "path": "data/LOD_ML_Datasets/MUTAG/prepared/graph_clean.nt",
+      "path": "data/sw4ml/MUTAG/prepared/graph_clean.nt",
       "bytes": 10717209,
       "sha256": "69fe3383ae36d6ea5064a6745f04402707e3108e3d395bb93a4ea6639d449b18"
     },
     {
       "label": "MUTAG:train",
-      "path": "data/LOD_ML_Datasets/MUTAG/prepared/train.txt",
+      "path": "data/sw4ml/MUTAG/prepared/train.txt",
       "bytes": 12435,
       "sha256": "673e3e9f2f141b85e45174c4312502797f1207957cd8f0d8315b806ae010c23e"
     },
     {
       "label": "MUTAG:test",
-      "path": "data/LOD_ML_Datasets/MUTAG/prepared/test.txt",
+      "path": "data/sw4ml/MUTAG/prepared/test.txt",
       "bytes": 3107,
       "sha256": "f9b2abc0080771d494c53d96bbf304b2ed7392b7e71d78512a55eb9ed69ef98b"
     },
     {
       "label": "MUTAG:manifest",
-      "path": "data/LOD_ML_Datasets/MUTAG/prepared/manifest.json",
-      "bytes": 1049,
-      "sha256": "d5ceb4ed7e30d5feb75fe37daf4542217683f51dd1a7dc7811bbdce17311a7b8"
+      "path": "data/sw4ml/MUTAG/prepared/manifest.json",
+      "bytes": 1009,
+      "sha256": "6b8ad28ecfa27f80af0decc64af4abf16632857c4ff02ae6675bff30a266c22a"
     },
     {
       "label": "BGS:graph",
-      "path": "data/LOD_ML_Datasets/BGS/prepared/graph_clean.nt",
+      "path": "data/sw4ml/BGS/prepared/graph_clean.nt",
       "bytes": 219139569,
       "sha256": "11bc3f2e86d3cef8a720d57f34a5b09347f307f7d92c014d8c98827a5e69b66e"
     },
     {
       "label": "BGS:train",
-      "path": "data/LOD_ML_Datasets/BGS/prepared/train.txt",
+      "path": "data/sw4ml/BGS/prepared/train.txt",
       "bytes": 6526,
       "sha256": "2173e93b81a018ac0ebc7b39be3f1eb2309555ea6c98a13fe4b3d937c42ab2be"
     },
     {
       "label": "BGS:test",
-      "path": "data/LOD_ML_Datasets/BGS/prepared/test.txt",
+      "path": "data/sw4ml/BGS/prepared/test.txt",
       "bytes": 1620,
       "sha256": "f8c23bb8b20f833da740d37773733796138a701a0d4634ece227224ab497d0d6"
     },
     {
       "label": "BGS:manifest",
-      "path": "data/LOD_ML_Datasets/BGS/prepared/manifest.json",
-      "bytes": 1213,
-      "sha256": "ba609ad8696667653266ed76ed47bbc2ce3660eebec63f8e60bec200e0a85946"
+      "path": "data/sw4ml/BGS/prepared/manifest.json",
+      "bytes": 1173,
+      "sha256": "0bcf532fdf773e7df435805f2f4e0023f196963ceeb2fc44913971683519e123"
     },
     {
       "label": "AM:graph",
-      "path": "data/LOD_ML_Datasets/AM/prepared/graph_clean.nt",
+      "path": "data/sw4ml/AM/prepared/graph_clean.nt",
       "bytes": 816676579,
       "sha256": "6d6054235ff1e1cc31c7ff4c159bdbd358279f5e6a4cb814353c040c4e4b3b73"
     },
     {
       "label": "AM:train",
-      "path": "data/LOD_ML_Datasets/AM/prepared/train.txt",
+      "path": "data/sw4ml/AM/prepared/train.txt",
       "bytes": 40062,
       "sha256": "f3862076680941d4cf2bd4983ce22e4e54e0612ad21eab0bbf72a8f7c7232098"
     },
     {
       "label": "AM:test",
-      "path": "data/LOD_ML_Datasets/AM/prepared/test.txt",
+      "path": "data/sw4ml/AM/prepared/test.txt",
       "bytes": 9898,
       "sha256": "fe017bdf6ecbd49a435daf891db0fad88b97aadda36f9b23f2687c6ec55dd07a"
     },
     {
       "label": "AM:manifest",
-      "path": "data/LOD_ML_Datasets/AM/prepared/manifest.json",
-      "bytes": 1955,
-      "sha256": "32d926804ea943ba8b5a15beb2741bb5e777badc1cf1d928a8ff2e3a05c7828b"
+      "path": "data/sw4ml/AM/prepared/manifest.json",
+      "bytes": 1895,
+      "sha256": "cb61a8d01cb97cb26ad0b64f959133c470173714d4af4b24158e66d2576ca0b9"
     }
   ],
   "file_count": 64,
-  "total_bytes": 1147892685
+  "total_bytes": 1147892505
 }

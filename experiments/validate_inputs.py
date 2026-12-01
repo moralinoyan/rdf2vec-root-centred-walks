@@ -10,7 +10,7 @@ from pathlib import Path
 
 
 REPOSITORY = Path(__file__).resolve().parents[1]
-DEFAULT_DESIGN = Path(__file__).resolve().parent / "design.json"
+DEFAULT_DESIGN = REPOSITORY / "config/design.json"
 
 
 def sha256(path: Path) -> str:
@@ -34,7 +34,7 @@ def required_inputs(repository: Path, design: dict) -> list[tuple[str, Path]]:
             )
         )
     for dataset in design["datasets"]["external"]:
-        root = repository / "data/LOD_ML_Datasets" / dataset / "prepared"
+        root = repository / "data/sw4ml" / dataset / "prepared"
         result.extend(
             (
                 (f"{dataset}:graph", root / "graph_clean.nt"),

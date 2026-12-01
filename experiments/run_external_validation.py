@@ -7,14 +7,14 @@ RandomWalker plus all three frozen RestartWalker probabilities.
 Examples from the repository root::
 
     # Inspect the initial three-seed plan without writing artifacts.
-    .venv/bin/python 1experiments/scripts/run_external_validation.py --dry-run
+    .venv/bin/python experiments/run_external_validation.py --dry-run
 
     # Run one small, resumable technical slice.
-    .venv/bin/python 1experiments/scripts/run_external_validation.py \
+    .venv/bin/python experiments/run_external_validation.py \
       --datasets MUTAG --seeds 42 --budgets 4
 
     # Initial external validation requested for all datasets.
-    .venv/bin/python 1experiments/scripts/run_external_validation.py \
+    .venv/bin/python experiments/run_external_validation.py \
       --seeds 42,43,44 --budgets 4,20,100
 """
 
@@ -33,7 +33,7 @@ from typing import Sequence
 import numpy as np
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT_ROOT = Path(__file__).resolve().parent
 for package_root in (ROOT / "pyRDF2Vec", ROOT / "dl-evaluation-framework", SCRIPT_ROOT):
     if str(package_root) not in sys.path:
@@ -64,44 +64,44 @@ from run_confirmatory_study import (  # noqa: E402
 )
 
 
-DATA_ROOT = ROOT / "data/LOD_ML_Datasets"
-OUTPUT_ROOT = ROOT / "1experiments/results/primary/external_validation"
-EXTENSION_OUTPUT_ROOT = ROOT / "1experiments/results/ablations/external_validation_extensions"
+DATA_ROOT = ROOT / "data/sw4ml"
+OUTPUT_ROOT = ROOT / "runs/external_validation"
+EXTENSION_OUTPUT_ROOT = ROOT / "runs/external_validation_extensions"
 LOOKAHEAD2_OUTPUT_ROOT = (
-    ROOT / "1experiments/results/ablations/external_validation_lookahead2"
+    ROOT / "runs/external_validation_lookahead2"
 )
 HARD_DEDUP_OUTPUT_ROOT = (
-    ROOT / "1experiments/results/ablations/external_validation_hard_dedup"
+    ROOT / "runs/external_validation_hard_dedup"
 )
 MULTI_LENGTH_OUTPUT_ROOT = (
-    ROOT / "1experiments/results/ablations/external_validation_multi_length"
+    ROOT / "runs/external_validation_multi_length"
 )
 MULTI_LENGTH_DUPLICATES_OUTPUT_ROOT = (
     ROOT
-    / "1experiments/results/ablations/external_validation_multi_length_duplicates"
+    / "runs/external_validation_multi_length_duplicates"
 )
 PATH_COUNT_MULTI_LENGTH_OUTPUT_ROOT = (
     ROOT
-    / "1experiments/results/ablations/external_validation_path_count_multi_length"
+    / "runs/external_validation_path_count_multi_length"
 )
 PATH_COUNT_PACKING_OUTPUT_ROOT = (
-    ROOT / "1experiments/results/ablations/external_validation_path_count_packing"
+    ROOT / "runs/external_validation_path_count_packing"
 )
 PATH_COUNT_ALPHA_OUTPUT_ROOT = (
-    ROOT / "1experiments/results/ablations/external_validation_path_count_alpha"
+    ROOT / "runs/external_validation_path_count_alpha"
 )
 RESIDUAL_MASS_PATH_COUNT_OUTPUT_ROOT = (
     ROOT
-    / "1experiments/results/ablations/external_validation_residual_mass_path_count"
+    / "runs/external_validation_residual_mass_path_count"
 )
 NGRAM_COMMUNITY_OUTPUT_ROOT = (
-    ROOT / "1experiments/results/ablations/external_validation_ngram_community"
+    ROOT / "runs/external_validation_ngram_community"
 )
 COMMUNITY_PAPER_OUTPUT_ROOT = (
-    ROOT / "1experiments/results/ablations/external_validation_community_paper"
+    ROOT / "runs/external_validation_community_paper"
 )
 BUDGET200_COMPARISON_OUTPUT_ROOT = (
-    ROOT / "1experiments/results/ablations/external_validation_budget200_comparison"
+    ROOT / "runs/external_validation_budget200_comparison"
 )
 # Ascending practical workload: graph size first, with labelled-root count as
 # a secondary consideration for walk extraction.

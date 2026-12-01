@@ -20,11 +20,9 @@ from typing import Any, Iterable
 
 
 REPOSITORY = Path(__file__).resolve().parents[1]
-SCRIPT_ROOT = REPOSITORY / "1experiments/scripts"
 for package_root in (
     REPOSITORY / "pyRDF2Vec",
     REPOSITORY / "dl-evaluation-framework",
-    SCRIPT_ROOT,
 ):
     if str(package_root) not in sys.path:
         sys.path.insert(0, str(package_root))
@@ -104,7 +102,7 @@ def dataset_paths(repository: Path, design: dict[str, Any], dataset: str):
         root = repository / "DL-TC-Generator/results/v1/synthetic_ontology" / dataset / "synthetic_ontology"
         return root / "graph.nt", load_entities(root / "dgl-ke-graph/data/entities.dict")
     if dataset in design["datasets"]["external"]:
-        root = repository / "data/LOD_ML_Datasets" / dataset / "prepared"
+        root = repository / "data/sw4ml" / dataset / "prepared"
         return root / "graph_clean.nt", labelled_entities(root)
     raise ValueError(f"Dataset is not frozen: {dataset}")
 
@@ -294,7 +292,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--task-table", type=Path, required=True)
     parser.add_argument("--array-index", type=int, required=True)
-    parser.add_argument("--design", type=Path, default=Path(__file__).resolve().parent / "design.json")
+    parser.add_argument("--design", type=Path, default=REPOSITORY / "config/design.json")
     parser.add_argument("--repository", type=Path, default=REPOSITORY)
     parser.add_argument("--output-root", type=Path, required=True)
     parser.add_argument("--dry-run", action="store_true")

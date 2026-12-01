@@ -14,7 +14,7 @@ from typing import Final, Tuple
 
 FREEZE_DATE: Final = "2026-10-29; revised 2026-11-06 12:59 CET"
 OUTPUT_DIRECTORY: Final = Path(
-    "1experiments/results/primary/confirmatory_main_study"
+    "runs/confirmatory_main_study"
 )
 TEST_CASES: Final[Tuple[str, ...]] = tuple(
     f"tc{index:02d}" for index in range(1, 13)
