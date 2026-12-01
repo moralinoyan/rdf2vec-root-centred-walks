@@ -29,7 +29,7 @@ python experiments/analyze_results.py \
 
 | Component | Source | Commit |
 | --- | --- | --- |
-| pyRDF2Vec | Thesis fork, branch `thesis-experiments`. The local submission bundle contains the checkout in `../pyRDF2Vec-fork`. | `f1685f0db5f87b6c6f1c5bfb5f69406ee7f0f5bd` |
+| pyRDF2Vec | [moralinoyan/pyRDF2Vec](https://github.com/moralinoyan/pyRDF2Vec/tree/thesis-experiments), branch `thesis-experiments`. | `f1685f0db5f87b6c6f1c5bfb5f69406ee7f0f5bd` |
 | DL-TC-Generator | [janothan/DL-TC-Generator](https://github.com/janothan/DL-TC-Generator) | `8c8a937f807fc90dbc2528fe99bcf23be7f7b38e` |
 | Evaluation helpers | [janothan/dl-evaluation-framework](https://github.com/janothan/dl-evaluation-framework) | `25edd326c9b2cf803844fac2c0b20ef81a87f379` |
 
@@ -37,10 +37,10 @@ The fork commit snapshots the local walker sources over upstream-derived base `4
 
 ## Prepare the environment and inputs
 
-Run these commands from the experiment repository. Use Python 3.9, the version used on bwUniCluster. Set `PYRDF2VEC_SOURCE` to the fork URL after publication or use the sibling checkout supplied with the local package.
+Run these commands from the experiment repository. Use Python 3.9, the version used on bwUniCluster.
 
 ```sh
-git clone "${PYRDF2VEC_SOURCE:-../pyRDF2Vec-fork}" pyRDF2Vec
+git clone https://github.com/moralinoyan/pyRDF2Vec.git
 git -C pyRDF2Vec checkout --detach f1685f0db5f87b6c6f1c5bfb5f69406ee7f0f5bd
 git clone https://github.com/janothan/DL-TC-Generator.git
 git -C DL-TC-Generator checkout --detach 8c8a937f807fc90dbc2528fe99bcf23be7f7b38e
